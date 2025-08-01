@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Poco de Diversión - Para Wendy</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <style>
+        .fun-container {
+            text-align: center;
+        }
+        #love-calculator {
+            margin-top: 30px;
+        }
+        #love-calculator input {
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        #love-result {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #e91e63;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="love-container fun-container">
+        <h2>¡Un Poco de Diversión para Mi Amor!</h2>
+        
+        <p>Porque nuestro amor también está lleno de risas y momentos divertidos, aquí tienes una pequeña sorpresa...</p>
+        
+        <div id="love-calculator">
+            <h3>Calculadora de Amor</h3>
+            <p>¡Veamos qué tan compatibles somos hoy! (Spoiler: ¡Siempre 100%!)</p>
+            <input type="text" id="name1" value="Andrew Toledo" readonly>
+            <input type="text" id="name2" value="Wendy Zeledon" readonly>
+            <button onclick="calculateLove()">Calcular Amor</button>
+            <div id="love-result"></div>
+        </div>
+        
+        <div class="navigation-buttons">
+            <button onclick="location.href=\'future_dreams.html\'">← Nuestros Sueños</button>
+            <button onclick="location.href=\'index.html\'">Volver al Inicio</button>
+        </div>
+    </div>
+
+    <script>
+        function calculateLove() {
+            const name1 = document.getElementById('name1').value;
+            const name2 = document.getElementById('name2').value;
+            const loveResult = document.getElementById('love-result');
+
+            if (name1 && name2) {
+                loveResult.innerHTML = 'Calculando...';
+                setTimeout(() => {
+                    loveResult.innerHTML = '¡Nuestro amor es 100% compatible! ❤️';
+                }, 2000);
+            } else {
+                loveResult.innerHTML = 'Por favor, ingresa ambos nombres.';
+            }
+        }
+    </script>
+</body>
+</html>
+
